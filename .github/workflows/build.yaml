@@ -20,4 +20,8 @@ jobs:
       uses: actions/upload-artifact@v5
       with:
         name: FBInk
-        path: Release/FBInk-*.tar.gz
+        path: |
+           Release/FBInk-*.tar.gz
+           libfbink.so*
+           Release/libfbink.so*
+        if-no-files-found: ignore
